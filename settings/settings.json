@@ -69,26 +69,6 @@
 	"git.mergeEditor": true,
 	"git.pruneOnFetch": true,
 	"git.verboseCommit": true,
-	"github.copilot.chat.commitMessageGeneration.instructions": [
-		{
-			"text": "Use English and Markdown formatting."
-		},
-		{
-			"text": "In the subject line, use the imperative mood and omit articles where possible, such as a, an, and the."
-		},
-		{
-			"text": "In the body, do not insert line breaks within paragraphs, to keep the text friendly for machine translation; assume there is no line length limit."
-		},
-		{
-			"text": "Follow the Conventional Commits specification."
-		},
-		{
-			"text": "Choose the commit type from the perspective of each project's primary stakeholders: end users for apps, consumers for packages or services."
-		},
-		{
-			"text": "In a monorepo, include the names of affected projects in the commit scope, separated by commas and spaces. For changes involving dependencies, include `deps` as the first item. If the change is workspace-wide, omit all other scope items and keep `deps` only."
-		}
-	],
 	"github.copilot.chat.languageContext.typescript7.enabled": true,
 	"github.copilot.chat.localeOverride": "ja",
 	"github.copilot.enable": {
